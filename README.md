@@ -2,7 +2,7 @@
 
 YOLOv8n fine-tuned to find faces with a mask, without a mask, and with a mask worn incorrectly. The notebook also converts the XML annotations to YOLO labels and splits the data 80/20.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/projects/face-mask
+**More:** https://m-abdullah-ab.vercel.app/projects/face-mask
 
 ## Run it
 
